@@ -1,13 +1,22 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
   <title>Bantu & Hawaiian Cultural Heritage Museum</title>
+
+  <!-- Bootstrap framework -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- Original museum stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <header>
@@ -15,7 +24,7 @@
     <p>Exploring Cultural Knowledge, Heritage, and Innovation</p>
   </header>
 
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="index.html">Home</a>
     <a href="calabashes.html">Calabashes</a>
     <a href="adornments.html">Ankle Ornaments</a>
@@ -25,14 +34,18 @@
   </nav>
 
   <main>
+
+    <!-- Introduction -->
     <section>
       <h2>Welcome to Our Digital Museum</h2>
+
       <p>
         This digital museum explores cultural traditions,
         technological knowledge, and historical achievements
         of selected Bantu-speaking African communities and
         Native Hawaiian communities.
       </p>
+
       <p>
         Through cultural objects, historical research, and
         comparisons, the museum highlights how different
@@ -41,6 +54,7 @@
       </p>
     </section>
 
+    <!-- Museum exhibits -->
     <section>
       <h2>Explore Our Exhibits</h2>
 
@@ -51,33 +65,397 @@
       </p>
       <a href="calabashes.html">Explore Calabashes</a>
 
-      <h3>Ankle Ornaments</h3>
+      <h3 class="mt-4">Ankle Ornaments</h3>
       <p>
         Explore the ankle ornaments featured in
         our comparative exhibit.
       </p>
       <a href="adornments.html">Explore Ankle Ornaments</a>
 
-      <h3>Water and Agriculture</h3>
+      <h3 class="mt-4">Water and Agriculture</h3>
       <p>
         Learn about traditional approaches to irrigation,
         agriculture, and water management.
       </p>
       <a href="water.html">Explore Water Systems</a>
 
-      <h3>Engineering and Innovation</h3>
+      <h3 class="mt-4">Engineering and Innovation</h3>
       <p>
         Examine architectural knowledge and engineering
         traditions, including Great Zimbabwe.
       </p>
       <a href="engineering.html">Explore Engineering</a>
     </section>
+
+    <!-- Photographs and Bootstrap columns -->
+    <section>
+      <h2>Cultural Objects in Our Collection</h2>
+
+      <p>
+        Gourds provide an example of how natural materials
+        can be transformed into useful cultural objects.
+      </p>
+
+      <div class="row g-4">
+
+        <div class="col-md-6">
+          <h3>Hawaiian Ipu</h3>
+
+          <img
+            src="Ipu (2).jpg"
+            class="img-fluid"
+            alt="Golden-brown Hawaiian ipu gourd">
+
+          <p>
+            A gourd from the museum's personal collection.
+          </p>
+        </div>
+
+        <div class="col-md-6">
+          <h3>Southern African Calabash</h3>
+
+          <img
+            src="Igula.jpg"
+            class="img-fluid"
+            alt="Southern African calabash container">
+
+          <p>
+            A calabash photographed for the museum project.
+          </p>
+        </div>
+
+      </div>
+
+      <p>
+        <small>
+          Objects and photographs: student personal collection.
+        </small>
+      </p>
+    </section>
+
+    <!-- HTML table and Bootstrap table styling -->
+    <section>
+      <h2>Comparing Cultural Knowledge</h2>
+
+      <p>
+        The following table summarizes the subjects
+        explored in our museum.
+      </p>
+
+      <div class="table-responsive">
+        <table class="table table-bordered table-striped">
+
+          <caption>
+            Overview of the museum's comparative exhibits
+          </caption>
+
+          <thead class="table-success">
+            <tr>
+              <th scope="col">Topic</th>
+              <th scope="col">Southern Africa</th>
+              <th scope="col">Hawaiʻi</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Gourds</td>
+              <td>Calabash containers</td>
+              <td>Ipu gourds</td>
+            </tr>
+
+            <tr>
+              <td>Adornment</td>
+              <td>Shangaan leg rattles</td>
+              <td>Hawaiian ankle ornaments</td>
+            </tr>
+
+            <tr>
+              <td>Agriculture</td>
+              <td>Historic Nyanga terracing</td>
+              <td>Loʻi kalo and ʻauwai</td>
+            </tr>
+
+            <tr>
+              <td>Engineering</td>
+              <td>Great Zimbabwe stone architecture</td>
+              <td>Puʻuhonua o Hōnaunau Great Wall</td>
+            </tr>
+          </tbody>
+
+        </table>
+      </div>
+
+      <p>
+        These comparisons highlight distinctive
+        cultural practices rather than suggesting
+        identical origins or meanings.
+      </p>
+    </section>
+
+    <!-- Embedded educational video -->
+    <section>
+      <h2>Watch: Great Zimbabwe</h2>
+
+      <p>
+        Great Zimbabwe demonstrates the architectural
+        knowledge and stone construction techniques
+        developed in southern Africa.
+      </p>
+
+      <p>
+        This educational film from The Metropolitan
+        Museum of Art explores the archaeological site
+        and its preservation.
+      </p>
+
+      <div class="ratio ratio-16x9">
+        <iframe
+          src="https://www.youtube.com/embed/G-6uKth3JQ0"
+          title="Great Zimbabwe, Africa's Cultural Landmarks, The Met"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p class="mt-3">
+        Video credit: The Metropolitan Museum of Art,
+        Africa's Cultural Landmarks series.
+      </p>
+
+      <p>
+        <a href="https://www.youtube.com/watch?v=G-6uKth3JQ0"
+           target="_blank" rel="noopener noreferrer">
+          Watch the video directly on YouTube
+        </a>
+      </p>
+    </section>
+
+    <!-- Interactive form using JavaScript -->
+    <section>
+      <h2>Interactive Museum Learning Activity</h2>
+
+      <p>
+        Choose a cultural heritage subject below.
+        JavaScript will display an educational fact
+        about your selected exhibit.
+      </p>
+
+      <form id="exhibitForm">
+
+        <div class="mb-3">
+          <label for="exhibitChoice" class="form-label">
+            Select an exhibit:
+          </label>
+
+          <select
+            id="exhibitChoice"
+            class="form-select"
+            required>
+
+            <option value="">Choose an exhibit</option>
+            <option value="calabash">Calabashes</option>
+            <option value="ornaments">Ankle Ornaments</option>
+            <option value="water">Water and Agriculture</option>
+            <option value="engineering">Engineering</option>
+
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-success">
+          Discover a Cultural Fact
+        </button>
+
+      </form>
+
+      <p
+        id="exhibitResult"
+        class="alert alert-light mt-3"
+        role="status"
+        aria-live="polite">
+        Your cultural heritage fact will appear here.
+      </p>
+    </section>
+
+    <!-- Visitor feedback form -->
+    <section>
+      <h2>Visitor Feedback</h2>
+
+      <p>
+        Which exhibit interested you the most?
+        Share your thoughts in this interactive
+        demonstration form.
+      </p>
+
+      <form id="feedbackForm">
+
+        <div class="mb-3">
+          <label for="favoriteExhibit" class="form-label">
+            Favorite Exhibit
+          </label>
+
+          <select
+            id="favoriteExhibit"
+            class="form-select"
+            required>
+
+            <option value="">Select an exhibit</option>
+            <option>Calabashes</option>
+            <option>Ankle Ornaments</option>
+            <option>Water and Agriculture</option>
+            <option>Engineering</option>
+
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label for="visitorComment" class="form-label">
+            What did you learn?
+          </label>
+
+          <textarea
+            id="visitorComment"
+            class="form-control"
+            rows="4"
+            maxlength="500"
+            required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-success">
+          Submit Feedback
+        </button>
+
+      </form>
+
+      <p
+        id="feedbackResult"
+        class="mt-3"
+        role="status"
+        aria-live="polite"></p>
+
+      <p>
+        <small>
+          Demonstration only. This form does not
+          collect, store, or send visitor information.
+        </small>
+      </p>
+    </section>
+
+    <!-- About project -->
+    <section>
+      <h2>About This Museum Project</h2>
+
+      <p>
+        This digital museum was created as part of
+        CS-200 Web Technology I at the University
+        of Hawaiʻi at Hilo.
+      </p>
+
+      <p>
+        The project combines anthropology, cultural
+        heritage research, and web technology.
+        It uses HTML, CSS, Bootstrap, multimedia,
+        and JavaScript to present educational content.
+      </p>
+
+      <p>
+        <a href="about.html">
+          Read More About the Museum
+        </a>
+      </p>
+    </section>
+
   </main>
 
   <footer>
-    <p>Educational Digital Museum | CS-200 Web Technology</p>
-    <p>Created for cultural heritage research and education.</p>
+    <p>
+      Bantu & Hawaiian Cultural Heritage Museum
+    </p>
+
+    <p>
+      Educational Digital Museum | CS-200 Web Technology
+    </p>
+
+    <p>
+      Student Cultural Heritage Research Project | 2026
+    </p>
   </footer>
+
+  <!-- JavaScript interactivity -->
+  <script>
+
+    // Interactive exhibit facts
+    const culturalFacts = {
+      calabash:
+        "Calabashes and ipu demonstrate how gourds can be prepared for practical and cultural uses in different communities.",
+
+      ornaments:
+        "Ankle ornaments and leg rattles can be connected to cultural expression, movement, and dance, depending on their particular traditions.",
+
+      water:
+        "Hawaiian loʻi kalo and historic Nyanga terraces illustrate different forms of environmental knowledge and landscape management.",
+
+      engineering:
+        "Great Zimbabwe and the Hawaiian Great Wall show traditions of skilled stone construction without mortar."
+    };
+
+    const exhibitForm =
+      document.getElementById("exhibitForm");
+
+    const exhibitResult =
+      document.getElementById("exhibitResult");
+
+    exhibitForm.addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      const selectedExhibit =
+        document.getElementById("exhibitChoice").value;
+
+      exhibitResult.textContent =
+        culturalFacts[selectedExhibit] ||
+        "Please select an exhibit.";
+
+    });
+
+
+    // Interactive visitor feedback demonstration
+    const feedbackForm =
+      document.getElementById("feedbackForm");
+
+    const feedbackResult =
+      document.getElementById("feedbackResult");
+
+    feedbackForm.addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      const favorite =
+        document.getElementById("favoriteExhibit").value;
+
+      const comment =
+        document.getElementById("visitorComment").value.trim();
+
+      if (favorite && comment) {
+
+        feedbackResult.textContent =
+          "Thank you for exploring the " + favorite +
+          " exhibit! This demonstration does not save or send your feedback.";
+
+        feedbackForm.reset();
+
+      } else {
+
+        feedbackResult.textContent =
+          "Please complete both fields.";
+
+      }
+
+    });
+
+  </script>
 
 </body>
 </html>
