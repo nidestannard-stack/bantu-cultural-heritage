@@ -369,12 +369,11 @@
     <!-- INTERACTIVE LEARNING ACTIVITY -->
     <section>
 
-      <h2>Interactive Museum Learning Activity</h2>
+      <h2>Explore Cultural Knowledge</h2>
 
       <p>
-        Choose a cultural heritage subject below.
-        JavaScript will display an educational fact
-        about your selected exhibit.
+        Select an exhibit to discover more about its
+        cultural traditions and historical context.
       </p>
 
       <form id="exhibitForm">
@@ -432,7 +431,7 @@
         role="status"
         aria-live="polite">
 
-        Your cultural heritage fact will appear here.
+        Select an exhibit above to begin.
 
       </p>
 
@@ -441,12 +440,11 @@
     <!-- VISITOR FEEDBACK FORM -->
     <section>
 
-      <h2>Visitor Feedback</h2>
+      <h2>Reflect on Your Visit</h2>
 
       <p>
-        Which exhibit interested you the most?
-        Share your thoughts in this interactive
-        demonstration form.
+        Which exhibit interested you most?
+        Share something you learned.
       </p>
 
       <form id="feedbackForm">
@@ -498,7 +496,7 @@
           type="submit"
           class="btn btn-success">
 
-          Submit Feedback
+          View My Reflection
 
         </button>
 
@@ -510,31 +508,19 @@
         role="status"
         aria-live="polite"></p>
 
-      <p>
-        <small>
-          Demonstration only. This form does not
-          collect, store, or send visitor information.
-        </small>
-      </p>
+
 
     </section>
 
-    <!-- ABOUT THE PROJECT -->
+    <!-- ABOUT THE MUSEUM -->
     <section>
 
-      <h2>About This Museum Project</h2>
+      <h2>About the Museum</h2>
 
       <p>
-        This digital museum was created as part of
-        CS-200 Web Technology I at the University
-        of Hawaiʻi at Hilo.
-      </p>
-
-      <p>
-        The project combines anthropology, cultural
-        heritage research, and web technology.
-        It uses HTML, CSS, Bootstrap, multimedia,
-        and JavaScript to present educational content.
+        Our museum brings together cultural objects,
+        historical research, and comparative perspectives
+        from southern Africa and Hawaiʻi.
       </p>
 
       <p>
@@ -555,11 +541,11 @@
     </p>
 
     <p>
-      Educational Digital Museum | CS-200 Web Technology
+      Exploring Cultural Knowledge, Heritage, and Innovation
     </p>
 
     <p>
-      Student Cultural Heritage Research Project | 2026
+      Cultural Heritage Museum | 2026
     </p>
 
   </footer>
@@ -627,10 +613,7 @@
       if (favorite && comment) {
 
         feedbackResult.textContent =
-          "Thank you for exploring the " + favorite +
-          " exhibit! This demonstration does not save or send your feedback.";
-
-        feedbackForm.reset();
+          "Your reflection on " + favorite + ": " + comment;
 
       } else {
 
